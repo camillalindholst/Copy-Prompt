@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Self Review-prompt</title>
+  <style>
+    /* Generel reset og baggrund */
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #4a90e2, #50e3c2);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+
+    .container {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 40px 30px;
+      border-radius: 15px;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+      max-width: 450px;
+      width: 100%;
+    }
+
+    h1 {
+      margin-bottom: 20px;
+      font-weight: 700;
+      font-size: 2.2rem;
+      letter-spacing: 1px;
+    }
+
+    p {
+      font-size: 1.1rem;
+      margin-bottom: 40px;
+      line-height: 1.5;
+      color: #e0e0e0;
+    }
+
+    button {
+      background: #fff;
+      color: #4a90e2;
+      font-size: 1.3rem;
+      font-weight: 600;
+      padding: 18px 0;
+      width: 100%;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      box-shadow: 0 6px 15px rgba(255, 255, 255, 0.4);
+      transition: background 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+      user-select: none;
+    }
+
+    button:hover {
+      background: #4a90e2;
+      color: #fff;
+      box-shadow: 0 8px 20px rgba(255, 255, 255, 0.7);
+    }
+
+    button:active {
+      transform: scale(0.98);
+      box-shadow: 0 4px 10px rgba(255, 255, 255, 0.5);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>AI Self Review-prompt</h1>
+    <p>Klik på knappen nedenfor for at kopiere teksten. Du kan derefter indsætte den i PairD ved at trykke <strong>Ctrl + V</strong>.</p>
+    <button id="copyButton">Kopiér teksten</button>
+  </div>
+
+  <script>
+    document.getElementById('copyButton').addEventListener('click', function() {
+      const textToCopy = "Her er den kopierede prompt";
+      navigator.clipboard.writeText(textToCopy).then(() => {
+        alert('Tekst kopieret til udklipsholder!');
+      }).catch(() => {
+        alert('Kunne ikke kopiere teksten. Prøv igen.');
+      });
+    });
+  </script>
+</body>
+</html>
